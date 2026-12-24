@@ -1,0 +1,13 @@
+[package]
+name = "canonical-cbor"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.87"
+description = "Zero-dependency, #![forbid(unsafe_code)] RFC 8949 deterministic CBOR and RFC 4648 Base64 codec emitted from Lean 4"
+repository = "https://github.com/AFDudley/canonical-cbor-rs"
+homepage = "https://github.com/AFDudley/canonical-cbor-rs"
+readme = "README.md"
+keywords = ["cbor", "rfc8949", "deterministic", "canonical", "base64"]
+categories = ["encoding", "parser-implementations"]
+
+[dependencies]

@@ -1,0 +1,15 @@
+name = "canonical-cbor-emitter"
+version = "0.1.0"
+defaultTargets = ["CanonicalCbor", "emit-cbor"]
+
+[leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+warningAsError = true
+
+[[lean_lib]]
+name = "CanonicalCbor"
+
+[[lean_exe]]
+name = "emit-cbor"
+root = "Main"

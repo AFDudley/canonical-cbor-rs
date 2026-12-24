@@ -1,0 +1,4 @@
+/target/
+/Cargo.lock
+/lean/.lake/
+/lean/lake-manifest.json
