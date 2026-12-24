@@ -109,9 +109,9 @@ cargo run --example base64
 
 ## Lean 4 emitter & drift verification
 
-`src/codec.rs` is generated directly from the self-contained Lean 4 package in [`lean/`](lean/):
+`src/codec.rs` is generated directly from the Lean 4 package in [`lean/`](lean/):
 
-- [`lean/CanonicalCbor/RustAst.lean`](lean/CanonicalCbor/RustAst.lean) — typed Rust AST, pure line renderer, `safeModule_no_unsafe` theorem, and `ModuleCert` declaration-completeness certificate (`ModuleCert.no_unsafe_lines`, `ModuleCert.required_rendered`).
+- [`lean-rust-ast`](https://github.com/AFDudley/lean-rust-ast) (pinned in [`lean/lakefile.toml`](lean/lakefile.toml)) — typed Rust AST, pure line renderer, `safeModule_no_unsafe` theorem, and `ModuleCert` declaration-completeness certificate (`ModuleCert.no_unsafe_lines`, `ModuleCert.required_rendered`, `ModuleCert.required_in_rendered`).
 - [`lean/CanonicalCbor/CborEmitter.lean`](lean/CanonicalCbor/CborEmitter.lean) — defines `cborModule` and kernel-checked `cborModuleCert`.
 - [`lean/Main.lean`](lean/Main.lean) — CLI executable `emit-cbor` supporting `--write <path>` and `--check <path>`.
 
