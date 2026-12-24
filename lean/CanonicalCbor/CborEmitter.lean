@@ -18,6 +18,7 @@ import CanonicalCbor.RustAst
 
 namespace CanonicalCbor.CborEmitter
 
+open CanonicalCbor.Types.Values
 open CanonicalCbor.RustAst
 
 private def t (s : String) (h : s ≠ "" := by decide) : NonEmptyText :=
